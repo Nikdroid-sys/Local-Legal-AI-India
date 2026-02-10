@@ -1,0 +1,39 @@
+/* ui/src/components/ChatWindow.css - Redesigned for Glassmorphism */
+
+.chat-window-container {
+  flex-grow: 1;
+  width: 100%;
+  max-width: 900px; /* Widen for a more spacious feel */
+  margin: 0 auto;
+  padding: 1.5rem;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.chat-messages {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem; /* Add space between message bubbles */
+  width: 100%;
+}
+
+/* Custom Scrollbar for Webkit browsers (Chrome, Safari) */
+.chat-window-container::-webkit-scrollbar {
+  width: 8px;
+}
+
+.chat-window-container::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.chat-window-container::-webkit-scrollbar-thumb {
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+
+.chat-window-container::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(255, 255, 255, 0.4);
+}

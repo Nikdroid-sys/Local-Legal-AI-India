@@ -1,0 +1,49 @@
+.citation-item {
+  background-color: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 15px;
+  margin-bottom: 15px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  transition: all 0.3s ease;
+}
+
+.citation-item:hover {
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.citation-title {
+  color: #333;
+  font-size: 1.1em;
+  margin-top: 0;
+  margin-bottom: 5px;
+}
+
+.citation-meta {
+  color: #555;
+  font-size: 0.9em;
+  margin-bottom: 10px;
+}
+
+.citation-details h5 {
+  color: #444;
+  font-size: 1em;
+  margin-top: 15px;
+  margin-bottom: 5px;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 5px;
+}
+
+.citation-details p,
+.citation-details blockquote {
+  color: #666;
+  font-size: 0.95em;
+  line-height: 1.6;
+}
+
+.citation-details blockquote {
+  border-left: 3px solid #ccc;
+  padding-left: 15px;
+  margin-left: 0;
+  font-style: italic;
+}

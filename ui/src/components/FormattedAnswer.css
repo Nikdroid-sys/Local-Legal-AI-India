@@ -1,0 +1,89 @@
+.formatted-answer {
+  color: #333;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+}
+
+.formatted-answer .cases-title {
+  font-size: 1.5em;
+  color: #2c3e50;
+  margin-top: 20px;
+  margin-bottom: 15px;
+  border-bottom: 2px solid #3498db;
+  padding-bottom: 5px;
+}
+
+.formatted-answer .case-item {
+  background-color: #f8f9fa;
+  border-left: 4px solid #3498db;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 4px;
+}
+
+.formatted-answer .case-title {
+  font-size: 1.2em;
+  color: #34495e;
+  margin-top: 0;
+  margin-bottom: 5px;
+}
+
+.formatted-answer .case-citation {
+  font-style: italic;
+  color: #7f8c8d;
+  margin-bottom: 10px;
+}
+
+.formatted-answer .case-summary {
+  color: #34495e;
+}
+
+.formatted-answer h1, .formatted-answer .markdown-h1 {
+  font-size: 2em;
+  color: #2c3e50;
+  font-weight: 600;
+  margin-bottom: 0.5em;
+}
+
+.formatted-answer h2, .formatted-answer .markdown-h2 {
+  font-size: 1.75em;
+  color: #2c3e50;
+  font-weight: 600;
+  margin-bottom: 0.5em;
+}
+
+.formatted-answer h3, .formatted-answer .markdown-h3 {
+  font-size: 1.5em;
+  color: #2c3e50;
+  font-weight: 600;
+  margin-bottom: 0.5em;
+}
+
+.formatted-answer h4, .formatted-answer .markdown-h4 {
+  font-size: 1.25em;
+  color: #2c3e50;
+  font-weight: 600;
+  margin-bottom: 0.5em;
+}
+
+.formatted-answer p, .formatted-answer .markdown-p {
+  font-size: 1em;
+  color: #34495e;
+  margin-bottom: 1em;
+}
+
+.formatted-answer ul, .formatted-answer .markdown-ul {
+  list-style-type: disc;
+  padding-left: 20px;
+  margin-bottom: 1em;
+}
+
+.formatted-answer ol, .formatted-answer .markdown-ol {
+  list-style-type: decimal;
+  padding-left: 20px;
+  margin-bottom: 1em;
+}
+
+.formatted-answer li, .formatted-answer .markdown-li {
+  margin-bottom: 0.5em;
+}

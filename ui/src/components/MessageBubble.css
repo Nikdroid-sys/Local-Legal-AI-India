@@ -1,0 +1,277 @@
+/* Citation Styles */
+.citations-container {
+  margin-top: 1rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--color-border-subtle);
+}
+
+.citation-collapsed {
+  cursor: pointer;
+  font-size: 0.9em;
+  color: var(--color-accent);
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.citation-collapsed:hover {
+  color: var(--color-accent-dark);
+  text-decoration: underline;
+}
+
+.citation-toggle {
+  background: var(--color-surface-soft);
+  border: 1px solid var(--color-border);
+  color: var(--color-text-secondary);
+  padding: 0.25rem 0.75rem;
+  border-radius: 15px;
+  font-size: 0.8em;
+  cursor: pointer;
+  margin-bottom: 1rem;
+  transition: background-color 0.2s ease;
+}
+
+.citation-toggle:hover {
+  background: var(--color-surface);
+}
+
+.citation-expanded .citation-toggle {
+  background: var(--color-surface-soft);
+  border: 1px solid var(--color-border);
+  color: var(--color-text-secondary);
+  padding: 0.25rem 0.75rem;
+  border-radius: 15px;
+  font-size: 0.8em;
+  cursor: pointer;
+  margin-bottom: 1rem;
+  transition: background-color 0.2s ease;
+}
+
+.citation-expanded .citation-toggle:hover {
+  background: var(--color-surface);
+}
+
+.citation-item {
+  margin-bottom: 1rem;
+  padding-left: 1rem;
+  border-left: 3px solid var(--color-accent);
+}
+
+.citation-item:last-child {
+  margin-bottom: 0;
+}
+
+.citation-item h4 {
+  font-size: 1em;
+  margin: 0 0 0.25rem 0;
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+.citation-item .citation-meta {
+  font-size: 0.85em;
+  color: var(--color-text-secondary);
+  margin: 0 0 0.5rem 0;
+}
+
+.citation-item p {
+  margin: 0.25rem 0;
+}
+
+.citation-item blockquote {
+  margin: 0.5rem 0 0 0;
+  padding: 0.5rem 1rem;
+  font-style: italic;
+  background-color: var(--color-surface-soft);
+  border-radius: 8px;
+  font-size: 0.9em;
+  color: var(--color-text-secondary);
+}
+
+/* Message Bubble General Styles */
+.message-bubble {
+  display: flex;
+  flex-direction: column;
+  max-width: 85%;
+  padding: 1rem 1.5rem;
+  border-radius: 24px;
+  box-shadow: var(--shadow-medium);
+  position: relative;
+  word-wrap: break-word;
+}
+
+.message-bubble.user {
+  background-color: var(--color-accent);
+  color: white;
+  align-self: flex-end;
+  border-bottom-right-radius: 8px;
+}
+
+.message-bubble.bot {
+  background-color: var(--color-surface);
+  color: var(--color-text-primary);
+  align-self: flex-start;
+  border-bottom-left-radius: 8px;
+}
+
+.message-bubble.system {
+  background-color: #f0f0f0; /* Or a specific system color */
+  color: var(--color-text-secondary);
+  align-self: center;
+  font-size: 0.9em;
+  width: 100%;
+  text-align: center;
+  box-shadow: none;
+  border: 1px solid var(--color-border);
+}
+
+
+.message-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+  font-size: 0.85em;
+}
+
+.message-sender {
+  font-weight: 700;
+}
+
+.message-bubble.user .message-sender,
+.message-bubble.user .message-timestamp {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.message-bubble.bot .message-sender {
+    color: var(--color-accent);
+}
+
+.message-timestamp {
+  font-size: 0.9em;
+  color: var(--color-text-secondary);
+}
+
+.message-content {
+  font-size: 1em;
+  line-height: 1.6;
+}
+
+.markdown-h1 {
+  font-size: 1.5em;
+  font-weight: 700;
+  margin-bottom: 0.8rem;
+  border-bottom: 2px solid var(--color-accent);
+  padding-bottom: 0.4rem;
+  color: var(--color-accent);
+}
+
+.markdown-h2 {
+  font-size: 1.3em;
+  font-weight: 700;
+  margin-bottom: 0.6rem;
+  border-bottom: 1px solid var(--color-border-subtle);
+  padding-bottom: 0.3rem;
+  color: var(--color-text-primary);
+}
+
+.markdown-h3 {
+  font-size: 1.15em;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  color: var(--color-text-primary);
+}
+
+.markdown-h4,
+.markdown-h5,
+.markdown-h6 {
+  font-size: 1em;
+  font-weight: 700;
+  margin-bottom: 0.4rem;
+}
+
+.markdown-p {
+    margin-bottom: 0.5rem;
+}
+.markdown-p:last-child {
+    margin-bottom: 0;
+}
+
+.markdown-ul,
+.markdown-ol {
+  padding-left: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.markdown-li {
+  margin-bottom: 0.25rem;
+}
+
+.markdown-blockquote {
+  margin: 1rem 0;
+  padding: 0.5rem 1rem;
+  font-style: italic;
+  background-color: var(--color-surface-soft);
+  border-left: 4px solid var(--color-accent);
+  color: var(--color-text-secondary);
+}
+
+.markdown-code {
+  background-color: var(--color-surface-soft);
+  padding: 0.2em 0.4em;
+  margin: 0;
+  font-size: 85%;
+  border-radius: 3px;
+}
+
+.markdown-pre {
+  background-color: var(--color-surface-soft);
+  border-radius: 8px;
+  padding: 1rem;
+  overflow-x: auto;
+}
+
+.markdown-pre .markdown-code {
+  padding: 0;
+  margin: 0;
+  font-size: 100%;
+  background-color: transparent;
+}
+
+
+/* Streaming Indicator */
+.streaming-indicator {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 0;
+}
+
+.streaming-indicator span {
+    width: 8px;
+    height: 8px;
+    margin: 0 4px;
+    background-color: var(--color-text-secondary);
+    border-radius: 50%;
+    display: inline-block;
+    animation: streaming-blink 1.4s infinite both;
+}
+
+.streaming-indicator span:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.streaming-indicator span:nth-child(3) {
+    animation-delay: 0.4s;
+}
+
+@keyframes streaming-blink {
+    0% {
+        opacity: 0.2;
+    }
+    20% {
+        opacity: 1;
+    }
+    100% {
+        opacity: 0.2;
+    }
+}

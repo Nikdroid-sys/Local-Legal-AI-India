@@ -1,0 +1,28 @@
+# Core Application
+fastapi
+uvicorn[standard]
+pydantic
+python-dotenv
+
+# Workflow and AI
+langgraph
+ollama
+qdrant-client==1.8.0
+sentence-transformers==2.2.2
+transformers==4.36.2
+huggingface-hub==0.20.3
+
+# OCR
+Pillow
+opencv-python-headless
+
+# PyTorch: Using CPU-only build for broader compatibility
+torch==2.1.2
+torchvision==0.16.2
+
+# Utilities
+numpy==1.26.4
+tqdm
+aiofiles
+python-multipart
+langdetect

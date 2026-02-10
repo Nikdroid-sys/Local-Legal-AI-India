@@ -1,0 +1,184 @@
+/* ui/src/components/ChatInput.css - Final Refinements */
+
+.chat-input-form {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.chat-input-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem;
+  padding-left: 1.5rem;
+  width: 100%;
+  background-color: var(--color-surface);
+  border-radius: 30px;
+  box-shadow: var(--shadow-medium);
+  border: 1px solid var(--color-border);
+  transition: all 0.2s ease-out;
+}
+
+.chat-input-bar:focus-within {
+  border-color: var(--color-accent);
+  box-shadow: 0 0 0 4px rgba(0, 123, 255, 0.15);
+}
+
+.input-icon-button {
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border-radius: 50%;
+  background-color: transparent;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: var(--color-text-secondary);
+  transition: all 0.2s ease-out;
+}
+
+.input-icon-button:hover:not(:disabled) {
+  background-color: var(--color-background);
+  color: var(--color-accent);
+}
+
+.input-icon-button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.input-icon-button svg {
+  width: 20px;
+  height: 20px;
+  stroke: currentColor;
+}
+
+.text-input {
+  flex-grow: 1;
+  font-size: 1.1em;
+  padding: 10px 5px;
+  border: none;
+  background-color: transparent;
+  color: var(--color-text-primary);
+  box-shadow: none;
+  border-radius: 0;
+}
+.text-input:focus {
+  outline: none;
+  box-shadow: none;
+  border-color: transparent;
+}
+
+.send-button {
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  border-radius: 50%;
+  background-color: var(--color-accent);
+  border: none;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease-out;
+}
+
+.send-button:hover:not(:disabled) {
+  background-color: #0056b3; /* Darker accent color */
+}
+
+/* FIX: Remove incorrect loading indicator from disabled send button */
+.send-button[disabled] {
+  transform: translateY(0);
+  box-shadow: none;
+  background-color: var(--color-accent);
+  opacity: 0.5;
+}
+.send-button[disabled]::after {
+    content: none; /* Remove the "..." */
+}
+.send-button::after {
+    content: none; /* Remove the default arrow, we use an SVG icon now */
+}
+
+
+/* Dropdown for plan selection - Themed to match */
+.plan-dropdown {
+  position: absolute;
+  bottom: calc(100% + 10px);
+  left: 0;
+  background-color: var(--color-surface);
+  border-radius: 18px; /* Match other elements */
+  box-shadow: var(--shadow-large);
+  padding: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  z-index: 10;
+  border: 1px solid var(--color-border);
+}
+
+.plan-dropdown button {
+  background-color: transparent;
+  color: var(--color-text-primary);
+  text-align: left;
+  border-radius: 12px; /* Rounded buttons inside */
+  font-weight: 600;
+  box-shadow: none;
+}
+
+.plan-dropdown button.active {
+  background-color: var(--color-accent);
+  color: white;
+}
+.plan-dropdown button:hover:not(.active) {
+  background-color: var(--color-background);
+  color: var(--color-accent);
+}
+
+.attachment-preview {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  background-color: var(--color-surface);
+  border-radius: 15px;
+  margin-bottom: 0.5rem;
+  font-size: 0.9em;
+  box-shadow: var(--shadow-small);
+  border: 1px solid var(--color-border);
+}
+
+.attachment-preview span {
+  flex-grow: 1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.remove-attachment-button {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  border-radius: 50%;
+  background-color: var(--color-background);
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: var(--color-text-secondary);
+  transition: all 0.2s ease-out;
+}
+
+.remove-attachment-button:hover {
+  background-color: var(--color-error);
+  color: white;
+}

@@ -1,0 +1,8 @@
+# Use this format in .aiexclude for best results
+env/
+venv/
+.env/
+node_modules/
+site-packages/
+bin/
+obj/
